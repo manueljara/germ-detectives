@@ -710,27 +710,6 @@ Deanna le mostró sus notas.
 “¿Puedo ayudar con el próximo picnic?”
 Los dos asintieron.`
           }
-        },
-        { // 9
-          printed: "img/book3/print/p9", artBox: [46, 23.9, 99.5, 100],
-          alt: {
-            en: "Sam and Deanna stand in front of a chalkboard titled Food Safety Rules and explain it to a group of children.",
-            es: "Sam y Deanna están frente a una pizarra titulada Food Safety Rules (Reglas de seguridad alimentaria) y se las explican a un grupo de niños."
-          },
-          text: {
-            en: `Sam and Deanna shared their food safety tips with their friends.
-“Cook meat thoroughly and wash fruits and vegetables,” said Sam.
-He pointed to the next picture. “Keep raw meat separate from foods that are ready to eat.”
-“And keep cold foods in the refrigerator,” added Deanna, pointing to the fridge on the board.
-“Before we eat, let’s wash our hands!”
-**Small steps can help keep our food safe.**`,
-            es: `Sam y Deanna compartieron con sus amigos consejos para comer de forma segura.
-“Cocinen bien la carne y laven las frutas y verduras”, dijo Sam.
-Señaló el siguiente dibujo. “Mantengan la carne cruda separada de los alimentos listos para comer”.
-“Y guarden los alimentos fríos en el refrigerador”, añadió Deanna, señalando el refrigerador dibujado en la pizarra.
-“¡Antes de comer, lavémonos las manos!”
-**Con pequeños pasos podemos cuidar la seguridad de nuestros alimentos.**`
-          }
         }
       ],
 
@@ -969,29 +948,9 @@ La alergia puede ser grave. Las personas que la tienen necesitan ayuda de un mé
 - Caminamos por el centro del camino, lejos del pasto alto.`
           }
         },
+        
         { // 8
           printed: "img/book4/print/p8", artBox: [46, 23, 100, 99.8],
-          alt: {
-            en: "In the living room, Sam and Deanna show a Vector Safety Rules poster to Ruby, a friend, and their dog.",
-            es: "En la sala, Sam y Deanna les muestran un cartel de reglas de seguridad contra vectores a Ruby, a un amigo y a su perro."
-          },
-          text: {
-            en: `Ruby and a friend studied the poster.
-“Can we make one for my house?” Ruby asked.
-Their dog settled beside her.
-“What about him?” asked Sam.
-**“Dogs can bring ticks home, too,”** said Deanna.
-“An adult can help us check him after walks.”`,
-            es: `Ruby y un amigo miraban el cartel.
-“¿Podemos hacer uno para mi casa?” preguntó Ruby.
-El perro se acostó a su lado.
-“¿Y él?” preguntó Sam.
-**“Los perros también pueden traer garrapatas a casa”**, dijo Deanna.
-“Un adulto nos puede ayudar a revisarlo después de los paseos”.`
-          }
-        },
-        { // 9
-          printed: "img/book4/print/p9", artBox: [46, 23, 100, 99.8],
           alt: {
             en: "In the yard, Ruby, Sam, and Deanna, all in long sleeves and long pants, smile and get ready for a walk.",
             es: "En el patio, Ruby, Sam y Deanna, todos con mangas largas y pantalones largos, sonríen y se preparan para salir a caminar."
